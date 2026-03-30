@@ -1,0 +1,254 @@
+================================================================================
+MR COFFEE – FULL INNHOLDS- OG TEKSTOVERSIKT
+Kilde: src/App.tsx, index.html, metadata.json, index.css (mars 2026)
+Bildefiler: public/images/
+================================================================================
+
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+A. PROSJEKT OG TEKNISK
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+
+metadata.json
+  name: Mr Coffee v2
+  description: Kaffeløsninger for bedrifter med kaffe som faktis smaker godt
+
+index.html
+  Språk (lang): en
+  Tittel: Mr Coffee v2
+  Rot: div#root, entry src/main.tsx
+
+index.css
+  Smooth scroll: html { scroll-behavior: smooth; }
+  Tema: coffee-50 … coffee-900, dark-jungle (#0f1f1a), fonter Inter + Outfit (display)
+
+Merking / merkevare på siden: «Mr Coffee» (copyright: Mr Coffee AS).
+E-post vist: post@mrcoffe.no (beholdt som i kode).
+
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+B. BILDER OG FILER (public/images/)
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+
+MrCoffee_Logo.svg
+  URL: /images/MrCoffee_Logo.svg
+  Alt / aria: Mr. Coffee (nav: «Mr. Coffee – hjem»)
+  Bruk: Fast toppmeny (skalerer: stor øverst, mindre etter scroll ca. h-[2.875rem] /
+        md:h-[3.1625rem] når scrollet); footer h-14 md:h-16 med drop-shadow,
+        ingen hvit bakplate. Footer har gradient nederst for kontrast.
+
+baerekraft-bakgrunn_2.jpeg
+  URL: /images/baerekraft-bakgrunn_2.jpeg
+  Alt: (tom i hero og bærekraft-bakgrunn)
+  Bruk: Hero bakgrunn (opacity 10 % + gradient); Bærekraft-seksjon full bredde under
+        fargegradient (grønnlig topp → mørk brun/sort bunn).
+
+hero-kaffe.jpg
+  Alt: Mr. Coffee produkter og kaffemaskin på kjøkkenbenk
+  Bruk: Hero høyre kolonne (fast ramme, avrundet).
+
+mikrobrennerier.jpg
+  Alt: Kafferisting og kvalitetskontroll
+  Bruk: Service-seksjon (video-stemning, play-knapp midt på bildet).
+
+om-oss-kaffe.jpg
+  Alt: (ved gjenbruk)
+  Bruk: Ikke referert i nåværende forsides kode (kan brukes senere).
+
+om-oss-kaffekopp.jpg
+  Alt: Kaffe servert på Mr. Coffee
+  Bruk: Om oss-seksjon stort bilde.
+
+produkt-kaffemaskin.jpg
+  Bruk: Produkter-seksjon, kategorikort Kaffemaskiner.
+
+produkt-kaffetrakter.jpg
+  Bruk: Produkter-seksjon, kategorikort Kaffetraktere.
+
+produkt-vannmaskin.jpg
+  Bruk: Produkter-seksjon, kategorikort Vannmaskiner.
+
+miljofyrtarn-sertifisert-virksomhet-vertikal-RGB.svg
+  Alt: Miljøfyrtårn – sertifisert virksomhet
+  Bruk: Kun Bærekraft-seksjon (stor, h-48 md:h-56 lg:h-64, drop-shadow, ingen hvit boks).
+  Merk: Ikke lenger brukt i Om oss.
+
+Ikoner (Lucide React, ikke bildefiler)
+  Coffee, Clock, Droplets, ShieldCheck, Users, Play, ChevronRight, ChevronDown, Menu, X,
+  Phone, Mail, MapPin, CheckCircle2
+
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+C. NAVIGASJON (fast topp, z-50, scroll-mt-28 på målseksjoner)
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+
+Stil desktop: VERSALER, tracking ~0.2em, font-semibold, liten punktstørrelse;
+              gap-6 xl:gap-8 mellom punkter.
+
+Desktop rekkefølge:
+  1) HJEM                    → #
+  2) PRODUKTER (nedtrekk)    → knapp, undermeny:
+        • Kaffemaskiner     → #produkter
+        • Kaffetraktere     → #produkter
+        • Vannmaskiner      → #produkter
+        • Kaffe og sortiment → #kaffe-og-sortiment
+  3) SERVICE                 → #service
+  4) OM OSS                  → #about
+  5) BÆREKRAFT               → #sustainability
+  6) BESTILLING              → #bestilling-info
+  7) KONTAKT                 → #kontakt
+  8) Be om tilbud            → knapp (ingen href i kode)
+
+Mobil: Hamburger (lg:hidden). Hjem, utfellbar Produkter (samme fire lenker),
+       deretter Service, Om oss, Bærekraft, Bestilling, Kontakt, Be om tilbud.
+
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+D. SIDEREKKEFØLGE (komponenter)
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+
+1. Navbar
+2. Hero
+3. TrustIndicators (tallstripe)
+4. ProdukterSection #produkter (mørk blokk med kategorikort)
+5. KaffeOgSortimentSection #kaffe-og-sortiment
+6. VideoSection #service
+7. AboutSection #about
+8. SustainabilitySection #sustainability
+9. BestillingIntroSection #bestilling-info
+10. ContactSection (ankre #kontakt, #bestilling)
+11. Footer
+
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+E. TEKST PER SEKSJON (hovedinnhold)
+––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
+
+--- Hero ---
+  Badge: Premium Kaffeløsninger for Bedrifter
+         (farge #b08d6d, ingen bakgrunns «pill»)
+  H1:    Bedre kaffe gir
+         bedre arbeidsdager.  (siste linje: italic, coffee-500)
+  Brød:  Vi leverer markedets beste kaffemaskiner til norske kontorer. Med 17 års
+         erfaring og lynrask service sørger vi for at kaffekoppen alltid er perfekt.
+  Knapper: Se våre maskiner → #produkter (+ chevron) | Kontakt oss
+  Layout: Mye padding under meny (pt-36 … lg:pt-52); bilde i avrundet ramme med
+           økt bredde/høyde (bl.a. max-bredde opptil ~31.25rem, høyde opptil ~36.5rem lg).
+
+--- Tillitsindikatorer ---
+  Kolonne 1: 17 år | Erfaring | I bransjen
+  Kolonne 2: 4000+ | Installasjoner | Kaffemaskiner
+  Kolonne 3: Raskt | Service | Ofte samme dag ved behov
+  Kolonne 4: 1500+ | Kunder | Fornøyde bedrifter
+
+--- Produkter (#produkter) — maskiner og vann (kategorikort) ---
+
+  Bakgrunn: bg-dark-jungle (tailwind: dark-jungle #0f1f1a)
+  Undertittel: Produkter og løsninger
+  H2: Kaffeløsninger tilpasset din bedrift.
+  Brødtekst (tre avsnitt):
+    1) Vi leverer kaffemaskiner og drikkeløsninger … 20 ansatte eller flere …
+    2) Vi har plukket ut de beste maskinene fra verdens ledende produsenter, tilpasset norske kontorer.
+    3) Hold de ansatte hydrert med våre moderne vannmaskiner som leverer iskaldt vann med og uten kullsyre.
+
+  Tre kategorikort (bilder alt = Kaffemaskiner / Kaffetraktere / Vannmaskiner,
+  referrerPolicy=no-referrer):
+    • Kaffemaskiner — «Kaffemaskiner for den perfekte koppen.» Ikon Coffee.
+      Knapp: Se kaffemaskiner → #produkter
+    • Kaffetraktere — «Tradisjonell trakting for store og små kontorer.» Ikon Clock.
+      Knapp: Se kaffetraktere → #produkter
+    • Vannmaskiner — «Friskt, kaldt vann med og uten kullsyre.» Ikon Droplets.
+      Knapp: Se vannmaskiner → #produkter
+
+--- Kaffe og sortiment (#kaffe-og-sortiment) ---
+  Bakgrunn: coffee-50, border-t
+  Overtekst: Sortiment
+  H2: Kaffe og sortiment
+  H3: Våre kaffeprodukter
+  Brødtekst: Kvalitetskaffe brent med kjærlighet. Vi leverer ferske bønner direkte til deres kontor.
+  Avsnitt 2: Vi fører også kakao, te, melk og tilbehør – alt dere trenger for gode drikkeopplevelser på jobben.
+
+--- Service (#service) ---
+  Overtekst: Service & Vedlikehold
+  H2: Vi passer på maskinen din.
+  Brødtekst: Våre teknikere er alltid i nærheten. Vi tilbyr opplæringsvideoer og rask
+             support slik at du aldri går tom for kaffe.
+  Punkter:
+    • Daglig renhold på 5 minutter
+    • Automatisk påfyll av bønner og melk
+    • Teknisk support via video og telefon
+    • Planlagt service etter avtale – utrykning når det trengs
+  Knapp: SERVICE → #kontakt (hvit, avrundet, chevron)
+
+  Høyre: Bilde mikrobrennerier.jpg, play-sirkel; dekorative boks (md+):
+         «Se video» / «Slik fungerer vår service»
+
+--- Om oss (#about) ---
+  Undertittel: Om oss (#b08d6d, versaler)
+  H2: Norsk kaffe for norske arbeidsplasser
+  Avsnitt 1:
+    Mr Coffee er et 100 % norskeid selskap med over 17 års erfaring i å levere
+    kaffeløsninger til norske arbeidsplasser.
+  Avsnitt 2:
+    Vi serverer i dag over 70.000 kopper varm drikke hver eneste dag, og har
+    fornøyde kunder over store deler av landet.
+  CTA-knapp: Om oss → #about (mørk, avrundet, chevron)
+  Bilde: om-oss-kaffekopp.jpg (stort, venstre på desktop)
+
+--- Bærekraft (#sustainability) ---
+  Bakgrunn: baerekraft-bakgrunn_2.jpeg + CSS-gradient (grønnlig topp, over i brun,
+            svært mørk nederst).
+  Overtekst: Bærekraft
+  H2: Ansvarlige valg fra bønne til kopp
+  Brødtekst:
+    Vi prioriterer leverandører og produkter med dokumentert miljøprofil, reduserer
+    avfall der vi kan, og hjelper kunder med å velge maskiner og rutiner som holder
+    lenger og bruker ressursene smartere.
+  Knapp: Bærekraft → #sustainability
+  Høyre: Miljøfyrtårn-SVG (stor, uten hvit bakgrunnsboks)
+  Seksjon: py-28 lg:py-36, min-h ca. 28rem
+
+--- Bestilling – intro (#bestilling-info) ---
+  Målgruppe: Eksisterende kunder (forbruksvarer, ikke nye maskiner).
+  Overtekst: Bestilling
+  H2: Bestilling for eksisterende kunder
+  Ingress:
+    Her bestiller dere som allerede er kunde hos oss – påfyll av kaffe, te, sjokolade
+    og det dere trenger til drikkeautomater og maskiner. Skal dere ha nytt utstyr eller
+    ny avtale, tar dere kontakt med oss direkte.
+  Punktliste:
+    • Bestill påfyll av kaffe, te, kakao og annet dere bruker i maskinene – ikke nye maskiner
+    • Samme gode kvalitet og faste leveranser som dere er vant til fra oss
+    • Gi beskjed om volum og produkter; vi bekrefter og leverer etter avtale
+    • Har dere spesielle ønsker eller sesongvariasjoner, hjelper vi dere å tilpasse
+  Knapp: Gå til bestilling → #bestilling (skjema)
+
+--- Kontaktblokk ---
+  Ytre: avrundet coffee-100 bakgrunn, to kolonner på stor skjerm.
+
+  Venstre (#kontakt):
+    H2: Klar for bedre kaffe på kontoret?
+    Tekst: Fyll ut skjemaet, så kontakter vi deg for en uforpliktende prat og en
+           gratis smaksprøve.
+    Ring oss: +47 22 33 44 55
+    E-post: post@mrcoffe.no
+
+  Høyre (#bestilling) – skjema:
+    Etiketter: Navn | Bedrift | E-post | Melding
+    Placeholders: Ola Nordmann | Bedrift AS | ola@bedrift.no |
+                  Fortell oss litt om deres behov...
+    Send-knapp: Send forespørsel
+
+--- Footer ---
+  Bakgrunn: coffee-900 + gradient nederst (lettere synlighet for logo).
+  Kolonne 1:
+    Logo MrCoffee_Logo.svg (uten hvit boks, skygge)
+    Tekst: Norges ledende leverandør av kaffeløsninger til bedrifter siden 2010.
+           Kvalitet, service og lidenskap i hver kopp.
+  Kolonne Produkter: Kaffemaskiner | Vannmaskiner | Kaffebønner | Tilbehør (href #)
+  Kolonne Selskapet: Om oss | Service & Support | Kontakt oss | Personvern (href #)
+  Kolonne Hovedkontor:
+    Kaffegata 1, 0123 Oslo, Norge
+    +47 22 33 44 55
+    post@mrcoffe.no
+  Bunn: © 2026 Mr Coffee AS. Alle rettigheter reservert.
+        LinkedIn | Instagram | Facebook (href #)
+
+================================================================================
+SLUTT PÅ DOKUMENT
+================================================================================

@@ -15,9 +15,14 @@
   --color-coffee-700: #5d4037;
   --color-coffee-800: #4e342e;
   --color-coffee-900: #3e2723;
+  --color-dark-jungle: #0f1f1a;
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-coffee-50 text-coffee-900 font-sans antialiased;
   }
