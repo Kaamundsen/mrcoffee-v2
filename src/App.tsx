@@ -255,9 +255,9 @@ const Hero = () => {
               h-[min(29rem,calc(100vw-3rem))] sm:h-[31.25rem] md:h-[34rem] lg:h-[36.5rem]"
           >
             <img 
-              src="/images/hero-kaffe.jpg" 
-              alt="Mr. Coffee produkter og kaffemaskin på kjøkkenbenk" 
-              className="w-full h-full object-cover object-center"
+              src="/images/hero-kontor.jpg" 
+              alt="Kaffeløsning på kontor" 
+              className="w-full h-full object-cover object-right"
             />
           </div>
         </motion.div>
@@ -269,9 +269,9 @@ const Hero = () => {
 const TrustIndicators = () => {
   const stats = [
     { icon: <Clock size={32} />, label: 'Erfaring', value: '17 år', sub: 'i bransjen' },
-    { icon: <Coffee size={32} />, label: 'Installasjoner', value: '4000+', sub: '' },
+    { icon: <Coffee size={32} />, label: 'Installasjoner', value: '4000+', sub: 'i Norge' },
     { icon: <Users size={32} />, label: 'Kunder', value: '1500+', sub: 'Fornøyde kunder' },
-    { icon: <ShieldCheck size={32} />, label: 'Service', value: 'Rask', sub: 'Ofte samme dag' },
+    { icon: <ShieldCheck size={32} />, label: 'Service', value: 'Rask', sub: '1-2 timer' },
   ];
 
   return (
@@ -391,24 +391,38 @@ const ProdukterSection = () => {
 const KaffeOgSortimentSection = () => (
   <section id="kaffe-og-sortiment" className="py-24 bg-coffee-50 scroll-mt-28 border-t border-coffee-200/60">
     <div className="max-w-7xl mx-auto px-6">
-      <span className="text-coffee-500 font-bold uppercase tracking-widest text-sm mb-4 block">
-        Utvalg
-      </span>
-      <h2 className="text-4xl md:text-5xl font-bold text-coffee-900 mb-8">
-        Kaffe, tilbehør og våre anbefalinger
-      </h2>
-      <div className="max-w-2xl space-y-5 text-lg text-coffee-600 leading-relaxed">
-        <p>
-          Vi har samlet kaffe, te, kakao og tilbehør fra leverandører vi vet leverer kvalitet – så
-          dere enkelt finner det som passer deres arbeidsplass.
-        </p>
-        <a
-          href="#kontakt"
-          className="inline-flex items-center gap-2 text-coffee-900 font-bold hover:gap-3 transition-all"
-        >
-          Se alle produkter
-          <ChevronRight size={20} />
-        </a>
+      <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div>
+          <span className="text-coffee-500 font-bold uppercase tracking-widest text-sm mb-4 block">
+            Utvalg
+          </span>
+          <h2 className="text-4xl md:text-5xl font-bold text-coffee-900 mb-8">
+            Kaffe, tilbehør og våre anbefalinger
+          </h2>
+          <div className="max-w-2xl space-y-5 text-lg text-coffee-600 leading-relaxed">
+            <p>
+              Vi har samlet kaffe, te, kakao og tilbehør fra leverandører vi vet leverer kvalitet – så
+              dere enkelt finner det som passer deres arbeidsplass.
+            </p>
+            <a
+              href="#kontakt"
+              className="inline-flex items-center gap-2 text-coffee-900 font-bold hover:gap-3 transition-all"
+            >
+              Se alle produkter
+              <ChevronRight size={20} />
+            </a>
+          </div>
+        </div>
+        <div className="order-first lg:order-none">
+          <div className="aspect-[4/5] max-h-[32rem] mx-auto w-full max-w-lg lg:max-w-none rounded-3xl overflow-hidden shadow-2xl border border-coffee-100 bg-coffee-100">
+            <img
+              src="/images/mikrobrennerier.jpg"
+              alt="Kafferisting og kvalitetskontroll"
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -633,8 +647,13 @@ const ContactSection = () => {
                   <Phone size={24} />
                 </div>
                 <div>
-                  <p className="text-sm text-coffee-500 font-bold uppercase tracking-wider">Telefon</p>
-                  <p className="text-xl font-bold text-coffee-900">+47 22 33 44 55</p>
+                  <p className="text-sm text-coffee-500 font-bold uppercase tracking-wider">Ring oss</p>
+                  <a
+                    href="tel:+4764866800"
+                    className="text-xl font-bold text-coffee-900 hover:text-coffee-700 transition-colors"
+                  >
+                    64 86 68 00
+                  </a>
                 </div>
               </div>
               <div className="flex items-center gap-6">
@@ -649,6 +668,17 @@ const ContactSection = () => {
                   >
                     post@mrcoffee.no
                   </a>
+                </div>
+              </div>
+              <div className="flex items-start gap-6">
+                <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-coffee-900 shadow-sm shrink-0">
+                  <MapPin size={24} />
+                </div>
+                <div>
+                  <p className="text-sm text-coffee-500 font-bold uppercase tracking-wider">Besøk oss</p>
+                  <p className="text-xl font-bold text-coffee-900 leading-snug">
+                    Gneisveien 2, 1914 Ytre Enebakk
+                  </p>
                 </div>
               </div>
             </div>
@@ -728,19 +758,38 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-bold text-lg mb-8">Hovedkontor</h4>
-            <ul className="space-y-4 text-coffee-400">
+            <h4 className="font-bold text-lg mb-8">Kontakt</h4>
+            <ul className="space-y-5 text-coffee-400">
+              <li className="flex items-start gap-3">
+                <Phone size={20} className="mt-1 flex-shrink-0" />
+                <span>
+                  <span className="block text-xs font-bold uppercase tracking-wider text-coffee-500 mb-1">
+                    Ring oss
+                  </span>
+                  <a href="tel:+4764866800" className="hover:text-white transition-colors">
+                    64 86 68 00
+                  </a>
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <Mail size={20} className="mt-1 flex-shrink-0" />
+                <span>
+                  <span className="block text-xs font-bold uppercase tracking-wider text-coffee-500 mb-1">
+                    E-post
+                  </span>
+                  <a href="mailto:post@mrcoffee.no" className="hover:text-white transition-colors">
+                    post@mrcoffee.no
+                  </a>
+                </span>
+              </li>
               <li className="flex items-start gap-3">
                 <MapPin size={20} className="mt-1 flex-shrink-0" />
-                <span>Kaffegata 1, <br />0123 Oslo, Norge</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Phone size={20} className="flex-shrink-0" />
-                <span>+47 22 33 44 55</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail size={20} className="flex-shrink-0" />
-                <span>post@mrcoffee.no</span>
+                <span>
+                  <span className="block text-xs font-bold uppercase tracking-wider text-coffee-500 mb-1">
+                    Besøk oss
+                  </span>
+                  Gneisveien 2, 1914 Ytre Enebakk
+                </span>
               </li>
             </ul>
           </div>
